@@ -1,1 +1,6 @@
-Welcome to the Group14repo wiki!
+
+# TEAM MENTOR :Dr SOWMYA TIPPA
+
+|SR.NO|NAME OF MEMBERS|ADDRESS            |HOBBIES  |PHOTO|BRANCH |
+|-----|---------------|-------------------|---------|-----|-------|
+|1|Anusha Karki|H.no 62 Kalmeshwar Housing Colony,Udyambag,Belgavi|cycling|<img src="https://user-images.githubusercontent.com/105356305/168415309-e4499482-8ca1-4e11-9091-011e591e7b59.jpeg" width=100>|Electonics and Commnication|
