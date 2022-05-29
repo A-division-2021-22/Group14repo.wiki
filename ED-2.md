@@ -3,13 +3,15 @@
 |SR.NO|    Function   |
 |-----|----------------------------------|
 |0.1|Sense the pistas|
-|0.2|Move the pistas toward deshelling section|
-|0.3|Start deshelling the pistas|
-|0.4|After deshelling separate the shell and nut|
-|0.5|Move the nuts towards withdrawal section|
-|0.6|Release the pistas|
-|0.7|Indicate the process completion|
-
+|0.2|Hold the pistas|
+|0.3|Move the pistas toward deshelling section|
+|0.4|Start deshelling the pistas|
+|0.5|After deshelling separate the shell and nut|
+|0.6|Move the nuts towards withdrawal section|
+|0.7|Store all waste nuts|
+|0.8|Release the pistas|
+|0.9|Indicate the process completion|
+|0.10|Sensing the deshelling of pista|
 
 
 ## 2.5 MORPHOLOGICAL CHART
