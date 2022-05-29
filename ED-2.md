@@ -1,5 +1,14 @@
 # Conceptual Design and Product Architecture 
-
+## 2.1 Establishing Function
+|SR.NO|    Function   |
+|-----|----------------------------------|
+|0.1|Sense the pistas|
+|0.2|Move the pistas toward deshelling section|
+|0.3|Start deshelling the pistas|
+|0.4|After deshelling separate the shell and nut|
+|0.5|Move the nuts towards withdrawal section|
+|0.6|Release the pistas|
+|0.7|Indicate the process completion|
 
 
 
