@@ -19,9 +19,9 @@
 |-----|-------------|-------|-------|-------|-------|
 |0.1|Mahine ON/OFF|**Button**![](https://github.com/A-division-2021-22/Group14repo/blob/main/wiki/download.jpg)|**Key** ![](https://github.com/A-division-2021-22/Group14repo/blob/main/wiki/key.jpg)|**Sensors**![](https://github.com/A-division-2021-22/Group14repo/blob/main/wiki/sensor.jpg )|**Remote**![](https://github.com/A-division-2021-22/Group14repo/blob/main/wiki/remote.jpg)|
 |0.2|Completion indicator|**Light/Led**![](https://github.com/A-division-2021-22/Group14repo/blob/main/wiki/led.jpg)|**Beep/Buzzer**![](https://github.com/A-division-2021-22/Group14repo/blob/main/wiki/buzzer.jpg)|**Vibration**![](https://github.com/A-division-2021-22/Group14repo/blob/main/wiki/vib.jpg)|**Speaker**![](https://github.com/A-division-2021-22/Group14repo/blob/main/wiki/speaker.jpg)|
-|0.3|Deshelling|Blade|Cutter|Crusher|Bar|
-|0.4|Separator|Fan|Mesh|||
-|0.5|Sensors|Sound sensor|Proximity sensor|Weight sensor||
+|0.3|Deshelling|Blade![](https://github.com/A-division-2021-22/Group14repo/blob/main/wiki/blade.jpg)|Cutter![](https://github.com/A-division-2021-22/Group14repo/blob/main/wiki/cutter.jpg)|Crusher![](https://github.com/A-division-2021-22/Group14repo/blob/main/wiki/crusher.jpg)|Bar![]( https://github.com/A-division-2021-22/Group14repo/blob/main/wiki/bar.jpg)|
+|0.4|Separator|Fan![](https://github.com/A-division-2021-22/Group14repo/blob/main/wiki/fan.jpg)|Mesh![](https://github.com/A-division-2021-22/Group14repo/blob/main/wiki/mesh.jpg)|
+|0.5|Sensors|Sound sensor![](https://github.com/A-division-2021-22/Group14repo/blob/main/wiki/sound%20sensor.jpg)|Proximity sensor![]( https://github.com/A-division-2021-22/Group14repo/blob/main/wiki/proximity%20sensor.jpg)|Weight sensor![](https://github.com/A-division-2021-22/Group14repo/blob/main/wiki/W%20sensor.jpg)|
 |0.6|Motor|DC motor|Single phase induction|Stepper motor|DC shunt motor|
 |0.7|Pista movement|Conveyer belt||||
 
